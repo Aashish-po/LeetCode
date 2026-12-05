@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aashish-po/LeetCode/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/Aashish-po/LeetCode/tree/master/0035-search-insert-position) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aashish-po/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Aashish-po/LeetCode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aashish-po/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Aashish-po/LeetCode/tree/master/0035-search-insert-position) |
 | [1201-ugly-number-iii](https://github.com/Aashish-po/LeetCode/tree/master/1201-ugly-number-iii) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Aashish-po/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Aashish-po/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
