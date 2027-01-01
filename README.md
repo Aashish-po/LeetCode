@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/Aashish-po/LeetCode/tree/master/1603-design-parking-system) |
 | [2029-stone-game-ix](https://github.com/Aashish-po/LeetCode/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aashish-po/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Aashish-po/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -520,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Aashish-po/LeetCode/tree/master/1260-shift-2d-grid) |
+| [1603-design-parking-system](https://github.com/Aashish-po/LeetCode/tree/master/1603-design-parking-system) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aashish-po/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Aashish-po/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aashish-po/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aashish-po/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aashish-po/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [1603-design-parking-system](https://github.com/Aashish-po/LeetCode/tree/master/1603-design-parking-system) |
 ## Data Stream
 |  |
 | ------- |
